@@ -1,0 +1,60 @@
+# Virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables
+.env
+
+# SQLite database
+*.db
+*.sqlite3
+shop.db
+
+# Alembic
+alembic/versions/*.pyc
+
+# Logs
+*.log
+
+# PyCharm
+../.idea/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build / distribution
+build/
+dist/
+*.egg-info/
+
+# Mypy
+.mypy_cache/
+
+# Ruff
+.ruff_cache/
+
+# Static files
+static/images/
+
+# Node modules (if frontend exists)
+node_modules/
+
+# Uploaded files
+uploads/
+
+# Temporary files
+*.tmp
+*.swp
